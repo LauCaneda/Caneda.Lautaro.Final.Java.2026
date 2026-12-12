@@ -18,7 +18,6 @@ El objetivo del proyecto fue aplicar los conceptos aprendidos durante la cursada
 
 La aplicación cuenta con una pantalla principal desde la cual se pueden visualizar, agregar, modificar, eliminar y administrar los vehículos registrados.
 
-**Captura de pantalla:**
 
 <img width="1198" height="707" alt="image" src="https://github.com/user-attachments/assets/ceab42f6-7dc5-41d7-ab42-3ed3fe2cca40" />
 
@@ -33,7 +32,6 @@ La aplicación permite guardar y cargar información utilizando distintos format
 - **JSON:** para guardar la información en una estructura organizada.
 - **TXT:** para exportar listados de vehículos de forma legible.
 
-**Captura de pantalla:**
 
 <img width="707" height="151" alt="image" src="https://github.com/user-attachments/assets/98d3dea2-f8f3-4c25-a66a-613d5e7968c4" />
 
@@ -74,9 +72,16 @@ Entre las principales funcionalidades de la aplicación se encuentran:
 En el repositorio se incluyen archivos de ejemplo generados por la aplicación para demostrar el funcionamiento de los distintos formatos de almacenamiento.
 
 - Archivo `.dat`
+  <img width="1426" height="258" alt="Captura de pantalla 2026-12-12 152954" src="https://github.com/user-attachments/assets/af97d2fb-bcf4-4d99-9e73-1f3821f63d74" />
+
 - Archivo `.csv`
+  <img width="384" height="179" alt="Captura de pantalla 2026-12-12 152828" src="https://github.com/user-attachments/assets/b1a6d755-08d6-4deb-8880-4dcdf03ef341" />
+
 - Archivo `.json`
+  <img width="408" height="616" alt="Captura de pantalla 2026-12-12 153012" src="https://github.com/user-attachments/assets/755d2781-5369-42b2-8668-17f45a80a4e0" />
+
 - Archivo `.txt`
+  <img width="904" height="245" alt="Captura de pantalla 2026-12-12 152915" src="https://github.com/user-attachments/assets/96ab62de-eddd-4cf3-af2a-bcc2454382d5" />
 
 ---
 
