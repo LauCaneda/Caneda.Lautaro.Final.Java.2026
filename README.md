@@ -72,16 +72,20 @@ Entre las principales funcionalidades de la aplicación se encuentran:
 En el repositorio se incluyen archivos de ejemplo generados por la aplicación para demostrar el funcionamiento de los distintos formatos de almacenamiento.
 
 - Archivo `.dat`
-  <img width="1426" height="258" alt="Captura de pantalla 2026-12-12 152954" src="https://github.com/user-attachments/assets/af97d2fb-bcf4-4d99-9e73-1f3821f63d74" />
+
+<img width="1426" height="258" alt="Captura de pantalla 2026-12-12 152954" src="https://github.com/user-attachments/assets/af97d2fb-bcf4-4d99-9e73-1f3821f63d74" />
 
 - Archivo `.csv`
-  <img width="384" height="179" alt="Captura de pantalla 2026-12-12 152828" src="https://github.com/user-attachments/assets/b1a6d755-08d6-4deb-8880-4dcdf03ef341" />
+
+<img width="384" height="179" alt="Captura de pantalla 2026-12-12 152828" src="https://github.com/user-attachments/assets/b1a6d755-08d6-4deb-8880-4dcdf03ef341" />
 
 - Archivo `.json`
-  <img width="408" height="616" alt="Captura de pantalla 2026-12-12 153012" src="https://github.com/user-attachments/assets/755d2781-5369-42b2-8668-17f45a80a4e0" />
+
+<img width="408" height="616" alt="Captura de pantalla 2026-12-12 153012" src="https://github.com/user-attachments/assets/755d2781-5369-42b2-8668-17f45a80a4e0" />
 
 - Archivo `.txt`
-  <img width="904" height="245" alt="Captura de pantalla 2026-12-12 152915" src="https://github.com/user-attachments/assets/96ab62de-eddd-4cf3-af2a-bcc2454382d5" />
+
+<img width="904" height="245" alt="Captura de pantalla 2026-12-12 152915" src="https://github.com/user-attachments/assets/96ab62de-eddd-4cf3-af2a-bcc2454382d5" />
 
 ---
 
