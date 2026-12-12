@@ -1,29 +1,89 @@
 # Caneda.Lautaro.Final.Java.2026
 
-CRUD - Vehiculos terrestres
+## CRUD - Vehículos terrestres
 
-Soy Lautaro Tomas Caneda y tengo 21 años. Estudio la tecnicatura en programacion de la UTN de Avellaneda y estoy por empezar mi 4to y ultimo cuatrimestre
+### Sobre mí
 
-La aplicacion que cree es para gestionar distintos tipos de vehiculos (autos, camiones o motos) y poder controlar el estado de las ruedas y el combustible entre otras caracteristicas mas especificas dependiendo del tipo de vehiculo que se este tratando.
-Desarrolle una interfaz grafica con javaFX para poder administrar los vehiculos de la manera mas comoda posible. 
+Soy Lautaro Tomás Caneda, tengo 21 años y estudio la Tecnicatura Universitaria en Programación en la UTN de Avellaneda. Estoy próximo a comenzar mi cuarto y último cuatrimestre.
+
+### Sobre el proyecto
+
+La aplicación que desarrollé permite gestionar distintos tipos de vehículos terrestres, como autos, camiones y motos. A través de una interfaz gráfica creada con JavaFX, es posible administrar sus características, controlar el estado de las ruedas y el nivel de combustible, además de realizar distintas operaciones específicas según el tipo de vehículo.
+
+El objetivo del proyecto fue aplicar los conceptos aprendidos durante la cursada de Programación II, utilizando programación orientada a objetos, colecciones, interfaces funcionales y manejo de archivos.
+
+---
+
+## Interfaz principal
+
+La aplicación cuenta con una pantalla principal desde la cual se pueden visualizar, agregar, modificar, eliminar y administrar los vehículos registrados.
+
+**Captura de pantalla:**
 
 <img width="1198" height="707" alt="image" src="https://github.com/user-attachments/assets/ceab42f6-7dc5-41d7-ab42-3ed3fe2cca40" />
 
-La aplicacion es capaz de guardar archivos CSV, JSON, DAT y TXT, ademas de cargarlos en su tabla principal
+---
+
+## Gestión de archivos
+
+La aplicación permite guardar y cargar información utilizando distintos formatos de archivo:
+
+- **DAT:** mediante serialización de objetos.
+- **CSV:** para almacenar los datos en formato separado por comas.
+- **JSON:** para guardar la información en una estructura organizada.
+- **TXT:** para exportar listados de vehículos de forma legible.
+
+**Captura de pantalla:**
 
 <img width="707" height="151" alt="image" src="https://github.com/user-attachments/assets/98d3dea2-f8f3-4c25-a66a-613d5e7968c4" />
 
---------------------------------------------------------------------------------------------------------------------------------------
+---
 
-<img width="384" height="179" alt="image" src="https://github.com/user-attachments/assets/0d8c6964-05e9-4231-8d92-45f8359c9388" />
+## Funcionalidades
 
-<img width="904" height="245" alt="image" src="https://github.com/user-attachments/assets/d3921908-5951-463c-832e-cbe41b9f8052" />
+Entre las principales funcionalidades de la aplicación se encuentran:
 
-<img width="1426" height="258" alt="image" src="https://github.com/user-attachments/assets/49a80619-d5b4-4207-9fe4-3b5a30c4709d" />
+- **CRUD:** alta, baja, modificación y consulta de vehículos.
+- **Tipos de vehículos:** gestión de autos, motos y camiones, cada uno con sus características particulares.
+- **Viajes:** consumo de combustible y desgaste de ruedas según el tipo de vehículo.
+- **Mantenimiento:** posibilidad de cambiar las ruedas y cargar combustible.
+- **Búsqueda y filtrado:** búsqueda de vehículos y aplicación de distintos criterios de filtrado.
+- **Ordenamiento:** organización de los vehículos mediante diferentes criterios.
+- **Operaciones masivas:** aplicación de determinadas acciones sobre todos los vehículos registrados.
 
-<img width="408" height="616" alt="image" src="https://github.com/user-attachments/assets/278a832d-b84b-4774-9da5-7ea9ba0414e5" />
+### Operaciones sobre vehículos
+
+<img width="713" height="105" alt="image" src="https://github.com/user-attachments/assets/cb4e7bdd-fadd-4582-979e-699da269add1" />
 
 
+### Búsqueda, filtrado y ordenamiento
 
+<img width="504" height="88" alt="image" src="https://github.com/user-attachments/assets/6de3e526-3df3-429d-b98c-9ecf5051a468" />
+
+
+---
+
+## Diagrama UML
+
+<!-- AGREGAR IMAGEN DEL DIAGRAMA UML -->
+
+---
+
+## Archivos de ejemplo
+
+En el repositorio se incluyen archivos de ejemplo generados por la aplicación para demostrar el funcionamiento de los distintos formatos de almacenamiento.
+
+- Archivo `.dat`
+- Archivo `.csv`
+- Archivo `.json`
+- Archivo `.txt`
+
+---
+
+## Ejecución del proyecto
+
+El proyecto utiliza Maven para la gestión de dependencias y JavaFX para la interfaz gráfica.
+
+Para ejecutarlo, se puede importar el proyecto desde un IDE compatible con Maven y ejecutar la clase principal de la aplicación.
 
 
