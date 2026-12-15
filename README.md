@@ -63,7 +63,7 @@ Entre las principales funcionalidades de la aplicación se encuentran:
 
 ## Diagrama UML
 
-<!-- AGREGAR IMAGEN DEL DIAGRAMA UML -->
+<img width="2490" height="1860" alt="uml final java caneda lautaro" src="https://github.com/user-attachments/assets/e6db6ae2-8d95-44a7-90c3-efca69590137" />
 
 ---
 
