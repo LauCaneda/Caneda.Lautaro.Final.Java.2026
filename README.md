@@ -79,10 +79,4 @@ En el repositorio se incluyen archivos de ejemplo generados por la aplicación p
 
 ---
 
-## Ejecución del proyecto
-
-El proyecto utiliza Maven para la gestión de dependencias y JavaFX para la interfaz gráfica.
-
-Para ejecutarlo, se puede importar el proyecto desde un IDE compatible con Maven y ejecutar la clase principal de la aplicación.
-
 
