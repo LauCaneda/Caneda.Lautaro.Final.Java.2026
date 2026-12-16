@@ -23,20 +23,6 @@ La aplicación cuenta con una pantalla principal desde la cual se pueden visuali
 
 ---
 
-## Gestión de archivos
-
-La aplicación permite guardar y cargar información utilizando distintos formatos de archivo:
-
-- **DAT:** mediante serialización de objetos.
-- **CSV:** para almacenar los datos en formato separado por comas.
-- **JSON:** para guardar la información en una estructura organizada.
-- **TXT:** para exportar listados de vehículos de forma legible.
-
-
-<img width="707" height="151" alt="image" src="https://github.com/user-attachments/assets/98d3dea2-f8f3-4c25-a66a-613d5e7968c4" />
-
----
-
 ## Funcionalidades
 
 Entre las principales funcionalidades de la aplicación se encuentran:
@@ -49,15 +35,19 @@ Entre las principales funcionalidades de la aplicación se encuentran:
 - **Ordenamiento:** organización de los vehículos mediante diferentes criterios.
 - **Operaciones masivas:** aplicación de determinadas acciones sobre todos los vehículos registrados.
 
-### Operaciones sobre vehículos
+---
 
-<img width="713" height="105" alt="image" src="https://github.com/user-attachments/assets/cb4e7bdd-fadd-4582-979e-699da269add1" />
+## Gestión de archivos
+
+La aplicación permite guardar y cargar información utilizando distintos formatos de archivo:
+
+- **DAT:** mediante serialización de objetos.
+- **CSV:** para almacenar los datos en formato separado por comas.
+- **JSON:** para guardar la información en una estructura organizada.
+- **TXT:** para exportar listados de vehículos de forma legible.
 
 
-### Búsqueda, filtrado y ordenamiento
-
-<img width="504" height="88" alt="image" src="https://github.com/user-attachments/assets/6de3e526-3df3-429d-b98c-9ecf5051a468" />
-
+<img width="707" height="151" alt="image" src="https://github.com/user-attachments/assets/98d3dea2-f8f3-4c25-a66a-613d5e7968c4" />
 
 ---
 
