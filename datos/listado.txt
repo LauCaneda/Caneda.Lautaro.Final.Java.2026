@@ -1,0 +1,7 @@
+==============================
+LISTADO DE VEHICULOS
+Filtro aplicado: Solo combustible DIESEL
+Total de registros: 1
+==============================
+1. Camion [patente=AB123CD, combustible=60%, ruedas=100%, tipo=DIESEL, carga=12000.0, acoplado=false]
+==============================
